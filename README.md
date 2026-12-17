@@ -17,4 +17,3 @@ Stardance is an ESP32-S3 telemetry board that records position, motion, altitude
 | 3D model | [STEP](cad/StardancePCB.step) |
 | Bill of materials | [Spreadsheet](bom/Stardance%20BOM.xlsx) · [CSV](bom/BOM_Formatted.csv) |
 
-The [archive](archive/placeholders/) preserves the original blank placeholder files.
