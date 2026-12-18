@@ -1,23 +1,26 @@
 # Stardance Flight Computer
 
-Stardance is an ESP32-S3 telemetry board that records position, motion, altitude and power use.
+I designed Stardance so I could look back at a rocket flight and see how high it went, how fast it spun, and where it landed.
 
-**Rev C · Four layers · Hardware review pending**  
-[Read the design changes and outstanding checks](pcb/README.md) · [View the schematic](docs/Stardance-Rev-C.pdf) · [Design journal](docs/JOURNAL.md)
+The board uses an ESP32-S3 to read the sensors and save the data to a microSD card. GPS tracks position, a pressure sensor helps estimate altitude, and two accelerometers and a gyroscope measure motion. The board also has a clock to timestamp readings and sensors for temperature, voltage, and current.
 
 <p align="center">
-  <img src="docs/images/Stardance-Rev-C.png" alt="Stardance revision C board layout with USB at the bottom and the antenna at the top" height="480">
-  <img src="docs/images/Stardance-Rev-C-back.png" alt="Rear silkscreen and ESP32 antenna clearance" height="480">
+  <img src="docs/images/Stardance-Rev-C.png" alt="Front of the Stardance Rev C board" width="42%">
+  <img src="docs/images/Stardance-Rev-C-back.png" alt="Back of the board showing the antenna clearance and connector labels" width="42%">
 </p>
 
-The marked antenna strip is clear of copper on all four layers. Some parts lack 3D models. All 94 board references remain in the KiCad project.
+## Where the project stands
+
+Rev C is a four-layer board that can run on USB-C or battery power. I kept copper off all four layers under the ESP32 antenna. Some parts don’t show up in the renders because they’re missing 3D models.
+
+The design passed KiCad’s electrical and layout checks. I still need to test power, sensor readings, data logging, and wireless range on a physical board.
 
 ## Project files
 
-| Design | Files |
-| --- | --- |
-| KiCad 10 | [Project](pcb/StardancePCB.kicad_pro) · [Board layout](pcb/StardancePCB.kicad_pcb) · [Schematic](pcb/StardancePCB.kicad_sch) |
-| Bill of materials | [Spreadsheet](bom/Stardance%20BOM.xlsx) · [CSV](bom/BOM_Formatted.csv) |
-| Earlier revision | [Technical guide](docs/README.md) · [STEP](cad/StardancePCB.step) · [Board](docs/images/board.png) · [PCB](docs/images/PCB.png) · [Schematic](docs/images/Schematic.png) |
+Open [StardancePCB.kicad_pro](pcb/StardancePCB.kicad_pro) in KiCad 10. Keep the [pcb folder](pcb/) together so the custom libraries load.
 
-Keep the full [pcb folder](pcb/) together so KiCad can load the custom libraries. The earlier STEP file and images predate the Rev C connector moves.
+- [Board layout](pcb/StardancePCB.kicad_pcb) and [schematic](pcb/StardancePCB.kicad_sch) ([PDF](docs/Stardance-Rev-C.pdf))
+- Parts list in [Excel](bom/Stardance%20BOM.xlsx) or [CSV](bom/BOM_Formatted.csv)
+- [Design journal](docs/JOURNAL.md) and [Rev C notes](pcb/README.md)
+
+The [STEP model](cad/StardancePCB.step) and [older guide](docs/README.md) show an earlier layout. The USB-C and microSD connectors have moved since then.
