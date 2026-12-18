@@ -1,17 +1,17 @@
-# Stardance Flight Computer
+# Falcon Flight Computer
 
-I designed Stardance so I could look back at a rocket flight and see how high it went, how fast it spun, and where it landed.
+I designed Falcon so I could look back at a rocket flight and see how high it went, how fast it spun, and where it landed.
 
-Stardance is a four-layer board built around an ESP32-S3. It’s designed to save sensor readings to a microSD card so I can graph them after the flight. I kept the top 6.45 mm of all four layers free of copper to leave room for the ESP32 antenna.
+Falcon is a four-layer board built around an ESP32-S3. It’s designed to save sensor readings to a microSD card so I can graph them after the flight. I kept the top 6.45 mm of all four layers free of copper to leave room for the ESP32 antenna.
 
 <p align="center">
-  <img src="docs/images/Stardance-Rev-C.png" alt="Front of the Stardance Rev C board" width="42%">
-  <img src="docs/images/Stardance-Rev-C-back.png" alt="Back of the board showing the antenna clearance and connector labels" width="42%">
+  <img src="docs/images/Falcon-Rev-C.png" alt="Front of the Falcon Rev C board" width="42%">
+  <img src="docs/images/Falcon-Rev-C-back.png" alt="Back of the board showing the antenna clearance and connector labels" width="42%">
 </p>
 
 ## What’s on the board
 
-The IDs in the tables match the labels in the [schematic](docs/Stardance-Rev-C.pdf). Some parts don’t appear in the renders because they’re missing 3D models.
+The IDs in the tables match the labels in the [schematic](docs/Falcon-Rev-C.pdf). Some parts don’t appear in the renders because they’re missing 3D models.
 
 ### Sensors and data logging
 
@@ -44,10 +44,10 @@ The IDs in the tables match the labels in the [schematic](docs/Stardance-Rev-C.p
 
 ## Project files
 
-Open [StardancePCB.kicad_pro](pcb/StardancePCB.kicad_pro) in KiCad 10. Keep the [pcb folder](pcb/) together so the custom libraries load.
+Open [FalconPCB.kicad_pro](pcb/FalconPCB.kicad_pro) in KiCad 10. Keep the [pcb folder](pcb/) together so the custom libraries load.
 
-- [Board layout](pcb/StardancePCB.kicad_pcb) and [schematic](pcb/StardancePCB.kicad_sch) ([PDF](docs/Stardance-Rev-C.pdf))
-- Parts list in [Excel](bom/Stardance%20BOM.xlsx) or [CSV](bom/BOM_Formatted.csv)
+- [Board layout](pcb/FalconPCB.kicad_pcb) and [schematic](pcb/FalconPCB.kicad_sch) ([PDF](docs/Falcon-Rev-C.pdf))
+- Parts list in [Excel](bom/Falcon%20BOM.xlsx) or [CSV](bom/BOM_Formatted.csv)
 - [Design journal](docs/JOURNAL.md) and [Rev C notes](pcb/README.md)
 
-The [STEP model](cad/StardancePCB.step) and [older guide](docs/README.md) show an earlier layout. The USB-C and microSD connectors have moved since then.
+The [STEP model](cad/FalconPCB.step) and [older guide](docs/README.md) show an earlier layout. The USB-C and microSD connectors have moved since then.

@@ -4,9 +4,9 @@
 	(generator_version "10.0")
 	(uuid "74614b07-239d-4e14-9d8d-81ac9b45655b")
 	(paper "A2")
- (title_block (title "Stardance  /  ESP32-S3 data logger") (rev "C") (comment 1 "Design review   /   Hardware validation pending"))
+ (title_block (title "Falcon  /  ESP32-S3 data logger") (rev "C") (comment 1 "Design review   /   Hardware validation pending"))
 	(lib_symbols
-		(symbol "Stardance:ADXL372BCCZ-RL"
+		(symbol "Falcon:ADXL372BCCZ-RL"
 			(pin_names
 				(offset 0.254)
 			)
@@ -35,7 +35,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Stardance:PQFN50P322X300X114-16N"
+			(property "Footprint" "Falcon:PQFN50P322X300X114-16N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -442,7 +442,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Stardance:BMP388"
+		(symbol "Falcon:BMP388"
 			(pin_names
 				(offset 1.016)
 			)
@@ -473,7 +473,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "Stardance:XDCR_BMP388"
+			(property "Footprint" "Falcon:XDCR_BMP388"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4551,7 +4551,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Stardance:LSM6DSOX"
+		(symbol "Falcon:LSM6DSOX"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4582,7 +4582,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "Stardance:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+			(property "Footprint" "Falcon:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7354,7 +7354,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Stardance:TPS54331DG4"
+		(symbol "Falcon:TPS54331DG4"
 			(pin_names
 				(offset 1.016)
 			)
@@ -7385,7 +7385,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "Stardance:SOIC127P599X175-8N"
+			(property "Footprint" "Falcon:SOIC127P599X175-8N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8964,7 +8964,7 @@
 			(uuid "1bea4e42-1a56-4707-ab0a-b763e357e679")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U1")
 					(unit 1)
@@ -9030,7 +9030,7 @@
 			(uuid "105fddb7-97f7-4f4f-8836-882a2aaaf26c")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "SW2")
 					(unit 1)
@@ -9096,7 +9096,7 @@
 			(uuid "cfe49536-304b-4a46-8732-489152d9d87b")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R1")
 					(unit 1)
@@ -9162,7 +9162,7 @@
 			(uuid "68d1dcb9-9fa2-4dc8-a9eb-86ada7d745d3")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C3")
 					(unit 1)
@@ -9228,7 +9228,7 @@
 			(uuid "cfd46d20-765b-4fcc-8b35-76972cc8f6ab")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "SW1")
 					(unit 1)
@@ -9294,7 +9294,7 @@
 			(uuid "116c764f-fbac-4d61-8e30-1f40f480a199")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R2")
 					(unit 1)
@@ -9360,7 +9360,7 @@
 			(uuid "ea05da26-48d0-4a54-b1d5-a65eb4466589")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C1")
 					(unit 1)
@@ -9426,7 +9426,7 @@
 			(uuid "52b19d14-3a0e-4faa-b210-9665ca08213f")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C2")
 					(unit 1)
@@ -9469,7 +9469,7 @@
 		(uuid "7b5631bd-06c0-4c7a-a87e-e88b0b3724f2")
 		(property "Reference" "J1" (at 184.15 39.37 0)  (effects (font (size 1.25 1.25) (bold yes))))
 		(property "Value" "USB_C_Receptacle_USB2.0_14P" (at 184.15 41.4655 0) (hide yes) (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Stardance:USB_C_Receptacle_HRO_TYPE-C-31-M-12_Edge"
+		(property "Footprint" "Falcon:USB_C_Receptacle_HRO_TYPE-C-31-M-12_Edge"
 			(at 184.15 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -9548,7 +9548,7 @@
 			(uuid "de9553c7-8bf8-4af7-b833-9d9a7b14b8af")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "J1")
 					(unit 1)
@@ -9614,7 +9614,7 @@
 			(uuid "11baabc8-e061-4636-adbc-f1cd39dac64b")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R4")
 					(unit 1)
@@ -9680,7 +9680,7 @@
 			(uuid "057cfa01-e09b-4073-a6a0-37022d089f43")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R3")
 					(unit 1)
@@ -9745,7 +9745,7 @@
 			(uuid "ea8b09eb-18e8-4553-b6f1-d369ddd7c349")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C18")
 					(unit 1)
@@ -9811,7 +9811,7 @@
 			(uuid "a7a024ab-65c0-49f4-ba27-6d9ab350f967")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "D2")
 					(unit 1)
@@ -9877,7 +9877,7 @@
 			(uuid "ee7bce1c-bd00-42c7-81e7-d765eb4e2363")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "D4")
 					(unit 1)
@@ -9943,7 +9943,7 @@
 			(uuid "9266e0b7-c1a2-4be5-a0e1-e6f23c5a0e3b")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C4")
 					(unit 1)
@@ -10009,7 +10009,7 @@
 			(uuid "c50b5898-2249-47ae-89f1-a1069b629293")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C5")
 					(unit 1)
@@ -10089,7 +10089,7 @@
 			(uuid "b23c16cb-3a3b-4c52-8b12-69fae0af1656")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U2")
 					(unit 1)
@@ -10158,7 +10158,7 @@
 			(uuid "f81020e0-2150-47aa-9931-33880f9bbf9b")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "J4")
 					(unit 1)
@@ -10224,7 +10224,7 @@
 			(uuid "bd10913c-8c43-4e9e-be40-2a4c6f089a70")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "F1")
 					(unit 1)
@@ -10290,7 +10290,7 @@
 			(uuid "f524fab0-967b-45a6-babd-5b95e95ae3b2")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "D1")
 					(unit 1)
@@ -10361,7 +10361,7 @@
 			(uuid "e1bfcb0e-67be-4cc2-a411-2939959ce991")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "Q1")
 					(unit 1)
@@ -10427,7 +10427,7 @@
 			(uuid "4978f0f9-278f-4cf4-8bb6-2fb10b38e8ef")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R11")
 					(unit 1)
@@ -10493,7 +10493,7 @@
 			(uuid "932238de-478b-43ce-8e52-ae04914c3e7c")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R13")
 					(unit 1)
@@ -10598,7 +10598,7 @@
 			(uuid "3120c793-5a7a-4496-bdea-d3a493a182cd")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U7")
 					(unit 1)
@@ -10664,7 +10664,7 @@
 			(uuid "36e17d47-dd06-4ebb-94a5-1023a46f3fe8")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C15")
 					(unit 1)
@@ -10692,7 +10692,7 @@
 (wire (pts (xy 457.2 55.88) (xy 454.66 55.88)) (stroke (width 0) (type default)) (uuid "494c385f-cd8d-44b7-9390-0952c70b7732"))
 (label "PH" (at 454.66 55.88 180) (effects (font (size 1.12 1.12)) (justify right bottom)) (uuid "f39ee363-ee1b-4776-b6f0-be0cfa873a83"))
 	(symbol
-		(lib_id "Stardance:TPS54331DG4")
+		(lib_id "Falcon:TPS54331DG4")
 		(at 474.98 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -10705,7 +10705,7 @@
 		(uuid "6bc41851-162b-4961-b362-334db54fe628")
 		(property "Reference" "U8" (at 474.98 41.91 0)  (effects (font (size 1.25 1.25) (bold yes))))
 		(property "Value" "TPS54331DG4" (at 474.98 44.0055 0)  (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Stardance:SOIC127P599X175-8N"
+		(property "Footprint" "Falcon:SOIC127P599X175-8N"
 			(at 474.98 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -10849,7 +10849,7 @@
 			(uuid "eea7af8a-c919-4ed4-901e-dd4589e1c933")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U8")
 					(unit 1)
@@ -10915,7 +10915,7 @@
 			(uuid "64fde1f9-9ac0-4761-8be4-4cd715d18bc1")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C25")
 					(unit 1)
@@ -10981,7 +10981,7 @@
 			(uuid "bab32cd4-9a6a-4596-82bd-52195f440d46")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "L2")
 					(unit 1)
@@ -11047,7 +11047,7 @@
 			(uuid "bcb40c15-7c1c-479e-bcbf-266d35795984")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "D3")
 					(unit 1)
@@ -11113,7 +11113,7 @@
 			(uuid "1253c268-af22-4b39-b459-b342975aa78b")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C24")
 					(unit 1)
@@ -11179,7 +11179,7 @@
 			(uuid "6e9716ba-d208-4c7d-8b50-eb3d7a40b707")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C19")
 					(unit 1)
@@ -11245,7 +11245,7 @@
 			(uuid "06572488-1e9e-4146-b866-0c874c796d20")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C20")
 					(unit 1)
@@ -11311,7 +11311,7 @@
 			(uuid "297434d6-d807-468f-a47b-ef2eef62c597")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C21")
 					(unit 1)
@@ -11377,7 +11377,7 @@
 			(uuid "b9901c28-032d-4936-8dd3-ca7fc03629f3")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C22")
 					(unit 1)
@@ -11443,7 +11443,7 @@
 			(uuid "aa3cb095-e5c6-410a-81e6-b27978812258")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R14")
 					(unit 1)
@@ -11509,7 +11509,7 @@
 			(uuid "032b0bdc-7768-4575-9b6a-32672971a7b8")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R15")
 					(unit 1)
@@ -11575,7 +11575,7 @@
 			(uuid "ed11ce19-eab8-4abf-9681-334288ea8086")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R12")
 					(unit 1)
@@ -11641,7 +11641,7 @@
 			(uuid "225cd509-506c-4791-940b-3782fc8a7a97")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C26")
 					(unit 1)
@@ -11707,7 +11707,7 @@
 			(uuid "4d051c91-d3f5-4573-9248-cba2c4024f68")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C31")
 					(unit 1)
@@ -11742,7 +11742,7 @@
 (wire (pts (xy 67.31 189.23) (xy 64.77 189.23)) (stroke (width 0) (type default)) (uuid "53f5b00c-9c90-43f4-bafd-0e9cacd67440"))
 (label "SPI_MOSI" (at 64.77 189.23 180) (effects (font (size 1.12 1.12)) (justify right bottom)) (uuid "f4f4fd8b-a01e-4eed-a611-462f80827c51"))
 	(symbol
-		(lib_id "Stardance:LSM6DSOX")
+		(lib_id "Falcon:LSM6DSOX")
 		(at 85.09 189.23 0)
 		(unit 1)
 		(body_style 1)
@@ -11755,7 +11755,7 @@
 		(uuid "9d196d26-4999-4263-8a57-a0f11f17e4dd")
 		(property "Reference" "U3" (at 85.09 168.91 0)  (effects (font (size 1.25 1.25) (bold yes))))
 		(property "Value" "LSM6DSOX" (at 85.09 171.0055 0)  (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Stardance:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+		(property "Footprint" "Falcon:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
 			(at 85.09 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -11953,7 +11953,7 @@
 			(uuid "e9af77cf-8dc4-49da-8be5-b77f3961bbe6")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U3")
 					(unit 1)
@@ -12019,7 +12019,7 @@
 			(uuid "5fdc17a4-86c6-4614-b2f7-d0650cffb57a")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C6")
 					(unit 1)
@@ -12085,7 +12085,7 @@
 			(uuid "3d00ee5b-0614-4358-9e8f-bbeafbe28d5d")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C7")
 					(unit 1)
@@ -12123,7 +12123,7 @@
 (wire (pts (xy 252.73 177.8) (xy 255.27 177.8)) (stroke (width 0) (type default)) (uuid "c83fc27e-255a-45d3-b167-f41510637351"))
 (global_label "GND" (shape input) (at 255.27 177.8 0) (effects (font (size 0.95 0.95)) (justify left)) (uuid "d28b9a2a-6ff4-482d-9fce-98c1355bf907"))
 	(symbol
-		(lib_id "Stardance:ADXL372BCCZ-RL")
+		(lib_id "Falcon:ADXL372BCCZ-RL")
 		(at 196.85 177.8 0)
 		(unit 1)
 		(body_style 1)
@@ -12135,7 +12135,7 @@
 		(uuid "5d1df3dc-2dec-4746-ab90-337683848fcd")
 		(property "Reference" "U11" (at 224.79 167.64 0)  (effects (font (size 1.25 1.25) (bold yes))))
 		(property "Value" "ADXL372BCCZ-RL" (at 224.79 169.7355 0)  (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Stardance:PQFN50P322X300X114-16N"
+		(property "Footprint" "Falcon:PQFN50P322X300X114-16N"
 			(at 196.85 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -12219,7 +12219,7 @@
 			(uuid "874b4dbf-d202-4058-a69a-c6e5452f3936")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U11")
 					(unit 1)
@@ -12285,7 +12285,7 @@
 			(uuid "91cf4dfa-e591-40c5-a32e-644fff9d9be1")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C8")
 					(unit 1)
@@ -12351,7 +12351,7 @@
 			(uuid "5ae97843-7c91-485f-b632-2bb0174c1971")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C9")
 					(unit 1)
@@ -12378,7 +12378,7 @@
 (wire (pts (xy 347.98 168.91) (xy 350.52 168.91)) (stroke (width 0) (type default)) (uuid "dbf32cf5-063a-4feb-856b-10ced9fac2e0"))
 (global_label "+3V3" (shape input) (at 350.52 168.91 0) (effects (font (size 0.95 0.95)) (justify left)) (uuid "ea49f05c-17ed-4499-9cef-beb73cc79abb"))
 	(symbol
-		(lib_id "Stardance:BMP388")
+		(lib_id "Falcon:BMP388")
 		(at 335.28 179.07 0)
 		(unit 1)
 		(body_style 1)
@@ -12391,7 +12391,7 @@
 		(uuid "2d29e030-4464-4b25-914c-9a9142637097")
 		(property "Reference" "U5" (at 335.28 161.29 0)  (effects (font (size 1.25 1.25) (bold yes))))
 		(property "Value" "BMP388" (at 335.28 163.3855 0)  (effects (font (size 1.1 1.1))))
-		(property "Footprint" "Stardance:XDCR_BMP388"
+		(property "Footprint" "Falcon:XDCR_BMP388"
 			(at 335.28 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -12625,7 +12625,7 @@
 			(uuid "cfaa0322-4e65-420c-aa12-6682da3e39ad")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U5")
 					(unit 1)
@@ -12691,7 +12691,7 @@
 			(uuid "4f0ec428-3bdf-433b-a163-aa136aa31030")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C10")
 					(unit 1)
@@ -12757,7 +12757,7 @@
 			(uuid "bd1437a5-7c3d-441b-aa4c-93bad2091482")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C11")
 					(unit 1)
@@ -12844,7 +12844,7 @@
 			(uuid "7934ed87-82ec-47db-b3df-a534ce953147")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U10")
 					(unit 1)
@@ -12910,7 +12910,7 @@
 			(uuid "7f144a65-0d6a-4e77-9a97-cb10b9b82cdf")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C30")
 					(unit 1)
@@ -13046,7 +13046,7 @@
 			(uuid "5eb30af1-b347-490b-bd4a-acdc38468f0c")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U6")
 					(unit 1)
@@ -13112,7 +13112,7 @@
 			(uuid "a47f75bb-fc20-49b8-9ec8-e8fd3a1a6eee")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "FB1")
 					(unit 1)
@@ -13178,7 +13178,7 @@
 			(uuid "fb8b5c13-fd23-419c-9c7c-49229496f5cd")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C12")
 					(unit 1)
@@ -13244,7 +13244,7 @@
 			(uuid "7269dfcb-4326-4161-8d28-6cbd9137a64e")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C13")
 					(unit 1)
@@ -13310,7 +13310,7 @@
 			(uuid "1142f57c-c653-45fa-bd9f-48672cedfdea")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R5")
 					(unit 1)
@@ -13376,7 +13376,7 @@
 			(uuid "a79a04ce-ea01-4877-9618-024cf491dbcb")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C14")
 					(unit 1)
@@ -13442,7 +13442,7 @@
 			(uuid "f60552c2-e471-4cd6-9959-2f3bdd8af823")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "J2")
 					(unit 1)
@@ -13546,7 +13546,7 @@
 			(uuid "c038116d-dfbe-4e0d-bdbe-37892ff4803f")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "J3")
 					(unit 1)
@@ -13612,7 +13612,7 @@
 			(uuid "fbf946ce-d15f-4286-a799-e97e4b4f7e2a")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R6")
 					(unit 1)
@@ -13678,7 +13678,7 @@
 			(uuid "dc67e666-5dbf-4cc5-8ada-6d2cf4f29cf0")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R7")
 					(unit 1)
@@ -13744,7 +13744,7 @@
 			(uuid "65f72e64-b007-42ad-b25e-6c164dccfc85")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R8")
 					(unit 1)
@@ -13810,7 +13810,7 @@
 			(uuid "73d08d8b-38b4-4834-8b9b-bbae493f9b3e")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R9")
 					(unit 1)
@@ -13875,7 +13875,7 @@
 			(uuid "82396146-defd-47e1-94e1-eed91e984722")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R10")
 					(unit 1)
@@ -13941,7 +13941,7 @@
 			(uuid "1e064415-c65e-4c32-99c0-4cc750ba097b")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C16")
 					(unit 1)
@@ -14007,7 +14007,7 @@
 			(uuid "c5d2a857-22e3-4bf7-b271-9463133e449c")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C17")
 					(unit 1)
@@ -14104,7 +14104,7 @@
 			(uuid "e9f3d109-84f6-4fd8-bdc2-fcd8cb6bdac0")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "U9")
 					(unit 1)
@@ -14170,7 +14170,7 @@
 			(uuid "b1310cef-1fa4-4785-b713-897a47b04855")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "Y1")
 					(unit 1)
@@ -14236,7 +14236,7 @@
 			(uuid "039aa0c5-3a61-46f6-bf30-ad3f1454d72f")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C27")
 					(unit 1)
@@ -14302,7 +14302,7 @@
 			(uuid "972cf32f-b029-4033-bf70-f44a4d38a07b")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C28")
 					(unit 1)
@@ -14368,7 +14368,7 @@
 			(uuid "5cf14f22-df23-4fbe-8bdb-74d3e000bd9a")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "C29")
 					(unit 1)
@@ -14434,7 +14434,7 @@
 			(uuid "44ddd0ef-3986-4bb2-ab93-99f904932396")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R16")
 					(unit 1)
@@ -14500,7 +14500,7 @@
 			(uuid "c71f5c35-08cc-4d51-a7a6-dd93a913a1b9")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R17")
 					(unit 1)
@@ -14566,7 +14566,7 @@
 			(uuid "2a3fdaf2-dbd6-48bb-8c8d-12621e92cfa0")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R26")
 					(unit 1)
@@ -14643,7 +14643,7 @@
 			(uuid "e48c47eb-c6e5-44fb-a3f6-4daa433f406f")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "D5")
 					(unit 1)
@@ -14752,7 +14752,7 @@
 			(uuid "530b95d6-02e6-49fd-a36e-e9f51f1f4ada")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "J5")
 					(unit 1)
@@ -14818,7 +14818,7 @@
 			(uuid "cffd7239-4ea4-4b45-be64-8578e324aa49")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R18")
 					(unit 1)
@@ -14884,7 +14884,7 @@
 			(uuid "b5b685ba-5ceb-48fb-be35-e9a0db18a0ff")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R19")
 					(unit 1)
@@ -14950,7 +14950,7 @@
 			(uuid "6a34eb86-4498-4d10-a34b-af54c8058fb7")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R20")
 					(unit 1)
@@ -15016,7 +15016,7 @@
 			(uuid "724fe6ec-f789-4e54-93ed-5259402ba268")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R21")
 					(unit 1)
@@ -15082,7 +15082,7 @@
 			(uuid "e8dc2b59-1d30-4a2d-86d0-7e92f7bbc364")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R22")
 					(unit 1)
@@ -15148,7 +15148,7 @@
 			(uuid "7cfb406f-6aa8-458f-a876-8633cf8a0f35")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R23")
 					(unit 1)
@@ -15214,7 +15214,7 @@
 			(uuid "8ff5696e-09b6-41af-b228-fafee0e0dfb2")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R24")
 					(unit 1)
@@ -15280,7 +15280,7 @@
 			(uuid "1333b04d-cf12-4d5e-b8d9-de8c6c0c3f14")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "R25")
 					(unit 1)
@@ -15356,7 +15356,7 @@
 			(uuid "b980ac70-3865-4f72-b7ab-9c5c9a0f0b7f")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "J6")
 					(unit 1)
@@ -15422,7 +15422,7 @@
 			(uuid "43f131ec-389f-422c-ba29-e998ebc542a5")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "TP1")
 					(unit 1)
@@ -15483,7 +15483,7 @@
 			(uuid "ad4ec1f2-781a-4ebe-9e88-a3583ebbe88c")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "TP2")
 					(unit 1)
@@ -15544,7 +15544,7 @@
 			(uuid "770a0fee-5ff8-4077-af70-1963e4844505")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "TP3")
 					(unit 1)
@@ -15605,7 +15605,7 @@
 			(uuid "f5a5e211-7291-489f-8dea-67e3d16144aa")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "TP4")
 					(unit 1)
@@ -15666,7 +15666,7 @@
 			(uuid "1d5e1c07-ab54-449f-988b-1bee09608465")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "TP5")
 					(unit 1)
@@ -15727,7 +15727,7 @@
 			(uuid "b9320d59-4943-4d5b-bf88-f4731f4ad02a")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "TP6")
 					(unit 1)
@@ -15788,7 +15788,7 @@
 			(uuid "9f8cccc5-5429-46e4-a31d-b9f46b9f4dc2")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "#FLG01")
 					(unit 1)
@@ -15849,7 +15849,7 @@
 			(uuid "d90620d9-7bca-46c1-be6f-09d224829c34")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "#FLG02")
 					(unit 1)
@@ -15910,7 +15910,7 @@
 			(uuid "1554b1ab-7854-4010-8bef-c3d8d36f9485")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "#FLG03")
 					(unit 1)
@@ -15971,7 +15971,7 @@
 			(uuid "bfd2b716-bcac-4b3f-ba5d-23dd994f6d1f")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "#FLG04")
 					(unit 1)
@@ -16032,7 +16032,7 @@
 			(uuid "c101e27a-da48-43a0-8eb8-0a8ab018199a")
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "#FLG05")
 					(unit 1)
@@ -16088,7 +16088,7 @@
 			)
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "H1")
 					(unit 1)
@@ -16144,7 +16144,7 @@
 			)
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "H2")
 					(unit 1)
@@ -16200,7 +16200,7 @@
 			)
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "H3")
 					(unit 1)
@@ -16255,7 +16255,7 @@
 			)
 		)
 		(instances
-			(project "StardancePCB"
+			(project "FalconPCB"
 				(path "/74614b07-239d-4e14-9d8d-81ac9b45655b"
 					(reference "H4")
 					(unit 1)
@@ -16263,7 +16263,7 @@
 			)
 		)
 	)
-(text "STARDANCE   /   REV C" (exclude_from_sim no) (at 19.05 386.08 0) (effects (font (size 2.1 2.1) (bold yes)) (justify left bottom)) (uuid "c64abd7d-19b2-430a-9b08-58dd11f443d3"))
+(text "FALCON   /   REV C" (exclude_from_sim no) (at 19.05 386.08 0) (effects (font (size 2.1 2.1) (bold yes)) (justify left bottom)) (uuid "c64abd7d-19b2-430a-9b08-58dd11f443d3"))
 (text "Matching signal labels connect across panels. Arrows identify supply rails. Crosses mark intentionally unused pins." (exclude_from_sim no) (at 19.05 393.7 0) (effects (font (size 1.4 1.4)) (justify left bottom)) (uuid "7fbf2874-648b-4654-ba30-721bbf459601"))
 (text "USB_5V and BUCK_5V feed the shared +5V rail through D2 and D4. Neither input provides battery charging." (exclude_from_sim no) (at 19.05 400.05 0) (effects (font (size 1.4 1.4)) (justify left bottom)) (uuid "dffbd564-37cc-4851-b816-b06e64156235"))
 	(sheet_instances

@@ -1,8 +1,8 @@
-# Stardance · Revision C
+# Falcon · Revision C
 
 **Hardware review candidate** · KiCad 10 · 54.5 × 86.225 mm · Four copper layers
 
-Open [StardancePCB.kicad_pro](StardancePCB.kicad_pro) with the whole folder present. The [schematic](StardancePCB.kicad_sch) and [layout](StardancePCB.kicad_pcb) use KiCad's standard libraries plus the local symbol and footprint tables in this folder. Keep `Stardance.kicad_sym` and `Stardance.pretty` with the project.
+Open [FalconPCB.kicad_pro](FalconPCB.kicad_pro) with the whole folder present. The [schematic](FalconPCB.kicad_sch) and [layout](FalconPCB.kicad_pcb) use KiCad's standard libraries plus the local symbol and footprint tables in this folder. Keep `Falcon.kicad_sym` and `Falcon.pretty` with the project.
 
 The original STEP assembly, screenshots and technical guide in the repository describe a previous layout. **Do not use those files for Rev C mechanical fit or fabrication.** The original parts list identifies components by reference but leaves several device ratings and ordering codes open.
 
@@ -32,8 +32,8 @@ KiCad 10.0.9 electrical checks, design rules with refilled zones and schematic p
 To repeat the checks from this directory with KiCad's standard libraries configured, run
 
 ```sh
-kicad-cli sch erc --exit-code-violations -o ERC.rpt StardancePCB.kicad_sch
-kicad-cli pcb drc --refill-zones --all-track-errors --schematic-parity --exit-code-violations -o DRC.rpt StardancePCB.kicad_pcb
+kicad-cli sch erc --exit-code-violations -o ERC.rpt FalconPCB.kicad_sch
+kicad-cli pcb drc --refill-zones --all-track-errors --schematic-parity --exit-code-violations -o DRC.rpt FalconPCB.kicad_pcb
 ```
 
 **Open items before fabrication**

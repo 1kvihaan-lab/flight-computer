@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Stardance / ESP32-S3 data logger")
+		(title "Falcon / ESP32-S3 data logger")
 		(rev "C")
 	)
 	(layers
@@ -219,7 +219,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/ad7ca137-4ac3-44a8-81e6-088db2751cb3")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -378,7 +378,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6ee2e6c1-8ba0-4045-903e-afe1166ea431")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -536,7 +536,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7d847be9-5fb6-43ed-b927-885efdd1ceaa")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -694,7 +694,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0d89b523-c4a9-48f4-a49e-553593f8ec45")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -852,7 +852,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f4aa8700-3b15-4de7-ba93-cb58557eb7dd")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1010,7 +1010,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/56c266e0-7472-4e52-9061-b4c51214bf36")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1168,7 +1168,7 @@
 		(property ki_fp_filters "*TSSOP*3x3mm?P0.5mm*")
 		(path "/0ffd1332-e2b2-4eac-9185-44bb2321599a")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1570,7 +1570,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/eb350e8c-d599-4a87-bb9c-e18494e6c024")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1728,7 +1728,7 @@
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm*")
 		(path "/bec71b0f-11c5-4e7d-bb32-79024aef2422")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2110,7 +2110,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/517d5de0-5e7e-43ec-a1ce-fed04570d94c")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2268,7 +2268,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/2c4a89cc-6fbe-4f72-9838-4af33138bf80")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2361,7 +2361,7 @@
 			)
 		)
 	)
-	(footprint "Stardance:XDCR_BMP388"
+	(footprint "Falcon:XDCR_BMP388"
 		(layer "F.Cu")
 		(uuid "2b9beefa-c6ce-4778-86b2-708652daf553")
 		(at 128.25 127)
@@ -2593,7 +2593,7 @@
 		)
 		(path "/2d29e030-4464-4b25-914c-9a9142637097")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2981,7 +2981,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/91bb5ad1-e425-4736-9b96-5f635e1040a1")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3139,7 +3139,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/dbd570d0-09cd-46a6-a403-07a563199007")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3297,7 +3297,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/cfac5765-0819-46a7-a2e5-e0437b462250")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3455,7 +3455,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/06da1eba-9392-4312-996a-b27b635ea5ee")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3605,7 +3605,7 @@
 		(property ki_fp_filters "ublox?MAX*")
 		(path "/8f9a0bca-3535-45bf-824a-ac46d3f34030")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4040,7 +4040,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/53dff680-3487-46fe-b3f0-61e2d35b62ec")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4215,7 +4215,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/72b56897-272b-40cf-9e07-ac25389b6697")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4565,7 +4565,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/6c08fcea-81c9-46f7-b2db-2c0f671d4885")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4682,7 +4682,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/af81017a-cf74-4857-9e82-14275c11291c")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4840,7 +4840,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d1098c5b-9503-4722-9ad2-94d62aff0f45")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4998,7 +4998,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e3af4906-7423-4457-96d4-66be0c647799")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5091,7 +5091,7 @@
 			)
 		)
 	)
-	(footprint "Stardance:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
+	(footprint "Falcon:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
 		(layer "F.Cu")
 		(uuid "50095229-8b2d-4cde-afc2-42e9475e1370")
 		(at 123 127.5)
@@ -5285,7 +5285,7 @@
 		)
 		(path "/9d196d26-4999-4263-8a57-a0f11f17e4dd")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5639,7 +5639,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/96636b03-6491-4a6c-996c-d76839fd87d0")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5756,7 +5756,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c41d068b-7ce6-416d-8c83-debbb3d3109f")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5915,7 +5915,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/f9681008-1459-4a71-b5a4-8b474cfd6c0c")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6178,7 +6178,7 @@
 		(property ki_fp_filters "Inductor_* L_* *Ferrite*")
 		(path "/77705c43-dfb5-47b8-ba93-2de2123527e7")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6336,7 +6336,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/1688d9e0-74c8-4d49-bc02-8a08f2f746a1")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6494,7 +6494,7 @@
 		(property ki_fp_filters "SOT?23?5*")
 		(path "/12b8ec49-01ba-43db-841e-3e5fb8a77eb6")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6896,7 +6896,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/3f9fbfda-b8c4-4c14-8182-de7585e11db6")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7055,7 +7055,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b1af0206-0b4c-4670-9461-de65052be267")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7206,7 +7206,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/d52fd092-5f1c-4443-aafa-5e0a0a46064b")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7381,7 +7381,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/ed56bb97-3c44-4b64-9a91-0685bb85e35d")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7539,7 +7539,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/bcbf6b39-0f7d-4230-af87-8b0c08f9859c")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7697,7 +7697,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/89644828-c95d-4602-845d-ca3db0d4dcc6")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7848,7 +7848,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e58f7051-9f15-4b5e-87d7-7c546c316372")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8023,7 +8023,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/29514c29-c8fd-4d18-967e-378ed8e37ce0")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8173,7 +8173,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/62d78c8c-9aee-4cf6-b369-1af84b5f3366")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8461,7 +8461,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/df043936-aaba-4037-9af9-0e94f592ca13")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8619,7 +8619,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f08821dd-6e38-49ea-a1c3-f7b29343ee01")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8712,7 +8712,7 @@
 			)
 		)
 	)
-	(footprint "Stardance:USB_C_Receptacle_HRO_TYPE-C-31-M-12_Edge"
+	(footprint "Falcon:USB_C_Receptacle_HRO_TYPE-C-31-M-12_Edge"
 		(layer "F.Cu")
 		(uuid "759b85a0-b7d1-48a4-8a65-ef7a72b4a16e")
 		(at 125 178.5)
@@ -8769,7 +8769,7 @@
 		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/7b5631bd-06c0-4c7a-a87e-e88b0b3724f2")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9215,7 +9215,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c37226ac-528e-489d-ae49-73545b3d385e")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9373,7 +9373,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/3bcb85b6-bd25-490e-9d77-0a4d063ff300")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9532,7 +9532,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/311796dc-2b36-41b3-90fa-0d15aae65ebf")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9648,7 +9648,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a9e8fac3-5e25-4787-95e4-30eb9c1109a8")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9806,7 +9806,7 @@
 		(property ki_fp_filters "SOT?563*")
 		(path "/2d0ee576-67a0-4384-8687-238962123b22")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10128,7 +10128,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/fb0e3511-0478-4eaa-adcd-c04e102741c1")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10286,7 +10286,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6cf77623-fc8c-44a8-9569-29cd0c260152")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10444,7 +10444,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b0f7b53a-d786-480f-bc16-fb68f3853f77")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10601,7 +10601,7 @@
 		)
 		(path "/5348638f-7747-4d03-8314-4b47756c37b2")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10918,7 +10918,7 @@
 			)
 		)
 	)
-	(footprint "Stardance:SOIC127P599X175-8N"
+	(footprint "Falcon:SOIC127P599X175-8N"
 		(layer "F.Cu")
 		(uuid "a4e17f46-03af-4ee6-882e-a922dcdaaa63")
 		(at 131.5 142.5)
@@ -11060,7 +11060,7 @@
 		)
 		(path "/6bc41851-162b-4961-b362-334db54fe628")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11349,7 +11349,7 @@
 		(property ki_fp_filters "Crystal*")
 		(path "/3cbaba62-0c8c-4928-839d-3a628ef7c367")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11566,7 +11566,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/b2642111-c479-4689-9140-4978942de782")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11682,7 +11682,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/814b236a-86a5-47ee-a3a1-20de56351723")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11965,7 +11965,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/8d4b6c13-d29f-44c8-9677-b300a739749a")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12174,7 +12174,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d7a74a00-fda2-4c96-aabc-f77707e10bfc")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12332,7 +12332,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/4f34f6a3-197b-4655-8e2b-979ad0be8d38")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12490,7 +12490,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/48c3ed58-c0e4-4e72-a4b9-ae6013ad3c4b")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12649,7 +12649,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b910df3d-4361-4bbf-a08e-86bab8a30f76")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12807,7 +12807,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6398c274-bf59-428d-934e-c123e6178b49")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12965,7 +12965,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a54f7a07-7050-47e1-b93b-c5052aac08c3")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13123,7 +13123,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/726aa360-9c7b-4e9a-81f5-527e402eb20b")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13281,7 +13281,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/975cde8e-f07f-45c5-98a9-89900f27039d")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13439,7 +13439,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/02425237-a411-47f9-88bd-8311c5ab9136")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13598,7 +13598,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d8ccc1dc-c44b-4dfc-a898-6be959ac8257")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13756,7 +13756,7 @@
 		(property ki_fp_filters "*Fuse*")
 		(path "/721d3da7-bd99-4d45-8f96-ec87b49418cc")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13914,7 +13914,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/9041fc46-4b16-40f6-853c-b30e057140e4")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14072,7 +14072,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7c93ebf3-f960-4a3a-bafe-8d090dc0b5dc")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14230,7 +14230,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/ff9c3dc9-9bf9-483d-bba0-c468a7fcffb5")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14380,7 +14380,7 @@
 		)
 		(path "/bb034b1e-f047-4586-bbd0-6c014db57b0c")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -14735,7 +14735,7 @@
 		(property ki_fp_filters "microSD*")
 		(path "/c4b807cd-5529-4f4b-9a79-9ae7728feda4")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15543,7 +15543,7 @@
 		)
 		(path "/4ab19009-6c5b-4937-b16c-f53e6c01b955")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -15907,7 +15907,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/74df39d7-7ed2-49e1-ba4b-5812dce6a73c")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16066,7 +16066,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f8b57d68-abc6-4693-966d-5445a46f9203")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16216,7 +16216,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/111791e2-0335-4186-8222-5275e274a7be")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16504,7 +16504,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/adcf4da6-4299-43ea-9721-85ab94c5c667")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16662,7 +16662,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/856b2306-e9f0-4d9a-9f62-d6bc1946044b")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16820,7 +16820,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dba7ecb6-bb30-4b98-a55a-08ee838983b6")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16970,7 +16970,7 @@
 		(property ki_fp_filters "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*")
 		(path "/c276acd9-5f83-459a-bbe6-83e58562bf93")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17361,7 +17361,7 @@
 		(property ki_fp_filters "ESP32?S3?WROOM?1*")
 		(path "/c1bce5ca-2b40-46c4-b971-29ecb69c60ca")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18301,7 +18301,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/3e92011d-181e-461f-9176-4415d75d8e85")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18469,7 +18469,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/75ad27b6-aa2f-4322-a7b9-ae9e796c44e7")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18644,7 +18644,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/72547178-ddd1-4e65-9a4c-a5bd67d9ff3a")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18737,7 +18737,7 @@
 			)
 		)
 	)
-	(footprint "Stardance:PQFN50P322X300X114-16N"
+	(footprint "Falcon:PQFN50P322X300X114-16N"
 		(layer "F.Cu")
 		(uuid "f431dec6-84ec-49b5-a2e8-c49fd1fcebc8")
 		(at 117.85 128 180)
@@ -18788,7 +18788,7 @@
 		(property ki_fp_filters "CC-16-4_ADI CC-16-4_ADI-M CC-16-4_ADI-L")
 		(path "/5d1df3dc-2dec-4746-ab90-337683848fcd")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19160,7 +19160,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/30b61ad7-7f09-41e6-a45d-d638664b27ab")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19311,7 +19311,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/7ebfde29-b3a8-42d7-9f68-b5121682a281")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19479,7 +19479,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/eae16e0a-c7a4-49d6-9f5d-823882038837")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19767,7 +19767,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/2916b9ef-8f68-4368-805e-9e59d7a440e0")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19925,7 +19925,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/bbbc836d-0a0a-4b4c-bec7-9c009020c65c")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20082,7 +20082,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20232,7 +20232,7 @@
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/2cd67245-8686-47b2-b008-c66e8aebc3e1")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20522,7 +20522,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/906979e9-bd5f-4d45-ab8e-97751f9f73b0")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20810,7 +20810,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/66e43817-f0ff-40b7-ad42-c59cfe6245eb")
 		(sheetname "/")
-		(sheetfile "StardancePCB.kicad_sch")
+		(sheetfile "FalconPCB.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -21492,7 +21492,7 @@
 			)
 		)
 	)
-	(gr_text "STARDANCE"
+	(gr_text "FALCON"
 		(at 105.7 99 0)
 		(layer "F.SilkS")
 		(uuid "80c3cdf9-8bd1-4874-8a27-4d12f3e9b497")
@@ -21791,7 +21791,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "STARDANCE"
+	(gr_text "FALCON"
 		(at 124.75 135 0)
 		(layer "B.SilkS")
 		(uuid "5ee3e69d-3227-4013-81e1-dd07b9bb17b5")

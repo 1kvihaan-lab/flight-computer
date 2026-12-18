@@ -1,6 +1,6 @@
 (footprint "SOIC127P599X175-8N"
 	(version 20260206)
-	(generator "stardance")
+	(generator "falcon")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -4 0)

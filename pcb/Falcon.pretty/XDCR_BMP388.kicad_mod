@@ -1,6 +1,6 @@
 (footprint "XDCR_BMP388"
 	(version 20260206)
-	(generator "stardance")
+	(generator "falcon")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -2.2 0)

@@ -1,4 +1,4 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "Stardance") (type "KiCad") (uri "${KIPRJMOD}/Stardance.pretty") (options "") (descr "Stardance project components"))
+	(lib (name "Falcon") (type "KiCad") (uri "${KIPRJMOD}/Falcon.pretty") (options "") (descr "Falcon project components"))
 )

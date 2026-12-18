@@ -1,4 +1,4 @@
-# Stardance — ESP32-S3 Multi-Sensor Telemetry Board
+# Falcon — ESP32-S3 Multi-Sensor Telemetry Board
 
 A compact, single-board data logger built around an **ESP32-S3** class module with
 **GNSS positioning**, **three-axis motion sensing**, **barometric altitude**, a
@@ -39,7 +39,7 @@ such as PCBWay.
 
 ## What the board does
 
-Stardance is a **sensor fusion and position logger**. In one small board it
+Falcon is a **sensor fusion and position logger**. In one small board it
 combines:
 
 - an **ESP32-S3** module with onboard antenna — the compute, Wi-Fi and BLE radio,
@@ -83,7 +83,7 @@ its lowest-power mode, data to flash or SD).
 | Mounting | 4 × mounting holes |
 | Programming | USB-C + 2 × 5 pin header |
 | Design tool | KiCad |
-| Source schematic | `StardancePCB.kicad_sch` |
+| Source schematic | `FalconPCB.kicad_sch` |
 | PCB file | `StardancB.kicad_pcb` |
 
 ---
@@ -614,7 +614,7 @@ crystal and the GNSS supply, and do not route signals across a plane split.
 
 | File | Description |
 | --- | --- |
-| `StardancePCB.kicad_sch` | KiCad schematic (source of truth for the netlist) |
+| `FalconPCB.kicad_sch` | KiCad schematic (source of truth for the netlist) |
 | `StardancB.kicad_pcb` | KiCad PCB layout, Rev B |
 | `README.md` | This document |
 

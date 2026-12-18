@@ -1,6 +1,6 @@
 (footprint "LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
 	(version 20260206)
-	(generator "stardance")
+	(generator "falcon")
 	(layer "F.Cu")
 	(descr "LGA, 14 Pin (https://www.st.com/resource/en/datasheet/lsm6ds3tr-c.pdf)")
 	(tags "LGA NoLead")

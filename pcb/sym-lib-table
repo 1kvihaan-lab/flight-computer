@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "Stardance") (type "KiCad") (uri "${KIPRJMOD}/Stardance.kicad_sym") (options "") (descr "Stardance project components"))
+	(lib (name "Falcon") (type "KiCad") (uri "${KIPRJMOD}/Falcon.kicad_sym") (options "") (descr "Falcon project components"))
 )
