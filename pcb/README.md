@@ -23,7 +23,7 @@ The original STEP assembly, screenshots and technical guide in the repository de
 | In2.Cu | 3.3 V plane | 18 µm |
 | B.Cu | Signals, power and ground fill | 35 µm |
 
-The provisional 1.6 mm stack uses 0.16 mm outer dielectrics and a 1.154 mm core. The inner planes stop below the ESP32 antenna keepout. This is a four-layer design. Switching the layer count back to two would disconnect the internal power distribution.
+The provisional 1.6 mm stack uses 0.16 mm outer dielectrics and a 1.154 mm core. The first 6.45 mm from the top edge is copper-free across the entire board. A named rule area blocks traces, vias, pads and pours on F.Cu, In1.Cu, In2.Cu and B.Cu, in addition to U1’s footprint keepout. All four fills stop at Y = 101.95 mm, 0.20 mm beyond the footprint keepout. The substrate remains in place. Keep metal hardware and wiring away from the marked antenna area on both sides. Verify wireless performance in the final enclosure per [Espressif’s module placement guidance](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html). This is a four-layer design. Switching the layer count back to two would disconnect the internal power distribution.
 
 ## Verification and limits
 

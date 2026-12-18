@@ -7,9 +7,10 @@ Stardance is an ESP32-S3 telemetry board that records position, motion, altitude
 
 <p align="center">
   <img src="docs/images/Stardance-Rev-C.png" alt="Stardance revision C board layout with USB at the bottom and the antenna at the top" height="480">
+  <img src="docs/images/Stardance-Rev-C-back.png" alt="Rear silkscreen and ESP32 antenna clearance" height="480">
 </p>
 
-The preview shows the layout. Some parts lack 3D models. All 94 board references remain in the KiCad project.
+The marked antenna strip is clear of copper on all four layers. Some parts lack 3D models. All 94 board references remain in the KiCad project.
 
 ## Project files
 
